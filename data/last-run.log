@@ -1,70 +1,65 @@
-FINN digest  2026-12-11 00:42 IST  window 2026-11-06 .. 2026-12-11
+FINN digest  2026-12-12 01:56 IST  window 2026-11-07 .. 2026-12-12
 baseline P(noticed | no filing) = 0.071; 'what matters' cut-off = 3x = 0.214
 market volume: 600 sessions from constituent medians (bhavcopy), 1235 with aggregate NIFTY 500 turnover as fallback
-prices: 20 stocks, latest session 2026-12-10; fx {'USD': 92.657, 'EUR': 99.9285, 'GBP': 119.735}
+prices: 20 stocks, latest session 2026-12-11; fx {'USD': 92.318, 'EUR': 99.5999, 'GBP': 119.2271}
 quiet period (quarter ended 2026-09-30): no holding is in one
-filings: 196 in window
-opaque titles opened locally: 41 (OCR pages: 1)
-events after folding: 160
+filings: 197 in window
+opaque titles opened locally: 43 (OCR pages: 1)
+events after folding: 161
 intraday: 18 filings timed during trading hours
 merged 3 events that were the same disclosure under two categories
   sector model RELIANCE: no peer factor passes
-  sector model HDFCBANK (R2 11%, 1 of 1 tested): its businesses by revenue (86% private banks, 14% insurers) [ICICIBANK, AXISBANK, HDFCLIFE, SBILIFE] t = 5.5, PC1 35%
-  sector model TCS (R2 65%, 1 of 1 tested): its Computers - Software & Consulting peers [INFY, HCLTECH, WIPRO, TECHM...] t = 20.7, PC1 66%
+  sector model HDFCBANK (R2 13%, 1 of 1 tested): its businesses by revenue (86% private banks, 14% insurers) [ICICIBANK, AXISBANK, HDFCLIFE, SBILIFE] t = 6.0, PC1 35%
+  sector model TCS (R2 65%, 1 of 1 tested): its Computers - Software & Consulting peers [INFY, HCLTECH, WIPRO, TECHM...] t = 20.8, PC1 66%
   sector model BHARTIARTL: no peer factor passes
-  sector model ITC (R2 7%, 1 of 1 tested): its Nifty FMCG peers [HINDUNILVR, UNITDSPR, MARICO, RADICO...] t = 4.3, PC1 29%
+  sector model ITC (R2 8%, 1 of 1 tested): its Nifty FMCG peers [PATANJALI, HINDUNILVR, MARICO, RADICO...] t = 4.6, PC1 27%
   sector model LT: no peer factor passes
-  sector model SUNPHARMA (R2 14%, 1 of 1 tested): its Pharmaceuticals peers [DIVISLAB, TORNTPHARM, LAURUSLABS, ZYDUSLIFE...] t = 6.1, PC1 41%
-  sector model MARUTI (R2 12%, 1 of 1 tested): its Passenger Cars & Utility Vehicles peers [M&M, HYUNDAI, TMPV, FORCEMOT...] t = 5.8, PC1 31%
-  sector model TITAN (R2 18%, 1 of 1 tested): its Gems, Jewellery And Watches peers [KALYANKJIL, PCJEWELLER, SKYGOLD, THANGAMAYL...] t = 7.2, PC1 36%
-  sector model BAJFINANCE (R2 21%, 1 of 1 tested): its Non Banking Financial Company (NBFC) peers [SHRIRAMFIN, CHOLAFIN, MUTHOOTFIN, LTF...] t = 7.9, PC1 45%
-  sector model ASIANPAINT (R2 7%, 1 of 1 tested): its Paints peers [BERGEPAINT, KANSAINER, JSWDULUX, INDIGOPNTS...] t = 4.1, PC1 30%
+  sector model SUNPHARMA (R2 13%, 1 of 1 tested): its Pharmaceuticals peers [DIVISLAB, TORNTPHARM, LAURUSLABS, ZYDUSLIFE...] t = 6.0, PC1 41%
+  sector model MARUTI (R2 12%, 1 of 1 tested): its Passenger Cars & Utility Vehicles peers [M&M, HYUNDAI, TMPV, FORCEMOT...] t = 5.7, PC1 30%
+  sector model TITAN (R2 17%, 1 of 1 tested): its Gems, Jewellery And Watches peers [KALYANKJIL, PCJEWELLER, SKYGOLD, THANGAMAYL...] t = 7.0, PC1 36%
+  sector model BAJFINANCE (R2 22%, 1 of 1 tested): its Non Banking Financial Company (NBFC) peers [SHRIRAMFIN, CHOLAFIN, MUTHOOTFIN, LTF...] t = 8.1, PC1 46%
+  sector model ASIANPAINT (R2 7%, 1 of 1 tested): its Paints peers [BERGEPAINT, KANSAINER, JSWDULUX, INDIGOPNTS...] t = 4.2, PC1 31%
   sector model ETERNAL (R2 14%, 1 of 1 tested): its named peers [SWIGGY, NYKAA, POLICYBZR, DELHIVERY...] t = 6.1, PC1 26%
-  sector model TRENT (R2 6%, 1 of 1 tested): its named peers [DMART, ABFRL, SHOPERSTOP, VMART...] t = 3.9, PC1 26%
-  sector model DIXON (R2 8%, 1 of 1 tested): its Consumer Electronics peers [HAVELLS, PGEL, IKIO, ONIDA...] t = 4.7, PC1 31%
-  sector model KAYNES (R2 13%, 1 of 1 tested): its Industrial Products peers [CPPLUS, SYRMA, HONAUT, JYOTICNC] t = 5.9, PC1 35%
-  sector model CGPOWER (R2 47%, 1 of 1 tested): its Heavy Electrical Equipment peers [ABB, BHEL, POWERINDIA, SIEMENS...] t = 14.4, PC1 56%
-  sector model SRF (R2 6%, 1 of 1 tested): its Commodity Chemicals peers [DEEPAKFERT, TATACHEM, GNFC, GUJALKALI...] t = 4.0, PC1 35%
-  sector model DEEPAKNTR (R2 7%, 1 of 1 tested): its Specialty Chemicals peers [PIDILITIND, FLUOROCHEM, NAVINFLUOR, AETHER...] t = 4.3, PC1 30%
-  sector model CREDITACC (R2 14%, 1 of 1 tested): its Microfinance Institutions peers [SATIN, MUTHOOTMF, FUSION, SPANDANA] t = 6.3, PC1 41%
-  sector model PAYTM (R2 8%, 1 of 1 tested): its Nifty Financial Services Ex-Bank peers [BSE, MCX, SHRIRAMFIN, POLICYBZR...] t = 4.6, PC1 25%
-moves without a filing: 112 examined, 45 with a supported explanation
+  sector model TRENT (R2 6%, 1 of 1 tested): its named peers [DMART, ABFRL, SHOPERSTOP, VMART...] t = 3.9, PC1 27%
+  sector model DIXON (R2 8%, 1 of 1 tested): its Consumer Electronics peers [HAVELLS, PGEL, IKIO, ONIDA...] t = 4.6, PC1 30%
+  sector model KAYNES (R2 14%, 1 of 1 tested): its Industrial Products peers [CPPLUS, SYRMA, HONAUT, JYOTICNC] t = 6.1, PC1 36%
+  sector model CGPOWER (R2 46%, 1 of 1 tested): its Heavy Electrical Equipment peers [ABB, BHEL, POWERINDIA, SIEMENS...] t = 14.3, PC1 56%
+  sector model SRF (R2 7%, 1 of 1 tested): its Commodity Chemicals peers [DEEPAKFERT, TATACHEM, GNFC, GUJALKALI...] t = 4.3, PC1 36%
+  sector model DEEPAKNTR (R2 7%, 1 of 1 tested): its Specialty Chemicals peers [PIDILITIND, FLUOROCHEM, NAVINFLUOR, AETHER...] t = 4.4, PC1 30%
+  sector model CREDITACC (R2 15%, 1 of 1 tested): its Microfinance Institutions peers [SATIN, MUTHOOTMF, FUSION, SPANDANA] t = 6.4, PC1 41%
+  sector model PAYTM (R2 9%, 1 of 1 tested): its Nifty Financial Services Ex-Bank peers [BSE, MCX, BAJFINANCE, CDSL...] t = 4.8, PC1 26%
+moves without a filing: 109 examined, 45 with a supported explanation
 risk: 20x20 covariance over 250 sessions, 1 eigenvalue(s) above the Marchenko-Pastur edge kept, the rest flattened
 
---- WHAT MATTERS (6)
+--- WHAT MATTERS (4)
   0.99 KAYNES     2026-11-15 Business update  Kaynes Technology approved a joint venture with Toyokawa Techno and voluntary strike-off o
          . ₹4,279 cr is 3.1e+02x this company's SEBI materiality line (₹14 cr, 5% of 3-year average profit)
-         . For scale: ₹4,279 cr is 23.40% of the company's market value (₹18,285 cr). Shown for scale; not in the score.
+         . For scale: ₹4,279 cr is 23.61% of the company's market value (₹18,127 cr). Shown for scale; not in the score.
          . The stock moved -13.6% vs market on 15.3x volume that session; for its volatility at the time, a day this unusual comes about 1 in 501. This event carries 86% of the credit among 4 that session.
   0.72 KAYNES     2026-11-14 Results          Q2 FY27: revenue +5%, PAT -67% YoY
          . The stock moved -13.6% vs market on 15.3x volume that session; for its volatility at the time, a day this unusual comes about 1 in 501. This event carries 11% of the credit among 4 that session.
   0.55 PAYTM      2026-11-19 M&A              Paytm Singapore Board approves partnership with Funding Societies, including a proposed in
          . ₹200 cr is 4.6x this company's SEBI materiality line (₹44 cr, 5% of 3-year average profit)
-         . For scale: ₹200 cr is 0.18% of the company's market value (₹109,481 cr). Shown for scale; not in the score.
-  0.42 BHARTIARTL 2026-11-06 Results          Q2 FY27: revenue +17%, PAT +24% YoY
-         . Filed at 13:04. In the next 30 minutes the volume-weighted price moved -0.30% against the session so far on 2.2x the usual volume for that time of day: a half hour like that comes about 1 in 10 at that time of day (n=1,475). Shown as evidence; not in the score.
-  0.33 HDFCBANK   2026-11-06 Management       V. N. Srivatsan joins as Chief Compliance Officer
-         . V. N. Srivatsan, Chief Compliance Officer: senior executive
-         . The stock moved +1.3% vs market on 2.3x volume that session; for its volatility at the time, a day this unusual comes about 1 in 36.
+         . For scale: ₹200 cr is 0.18% of the company's market value (₹109,558 cr). Shown for scale; not in the score.
   0.21 BAJFINANCE 2026-11-30 Management       Mathan Babu Kasilingam joins as Group Chief Resilience and Information Security Officer
          . Mathan Babu Kasilingam, Group Chief Resilience and Information Security Officer: senior executive
---- WORTH A GLANCE (48)
+--- WORTH A GLANCE (54)
   0.14 HDFCBANK   2026-11-25 Management       Change in Director(s) of the company
          . The stock moved +1.6% vs market on 1.7x volume that session; for its volatility at the time, a day this unusual comes about 1 in 36.
   0.13 DIXON      2026-11-24 Management       Aruna Jayanthi joins as Other
          . Aruna Jayanthi, Other: board oversight role
          . The stock moved -5.3% vs market on 1.3x volume that session; for its volatility at the time, a day this unusual comes about 1 in 36. This event carries 54% of the credit among 2 that session.
   0.13 DEEPAKNTR  2026-12-02 Other            General Updates
-  0.12 DIXON      2026-11-21 Business update  Update on Asset Purchase Agreement executed between Dixon Technologies (India) Limited and
+  0.13 DIXON      2026-11-21 Business update  Update on Asset Purchase Agreement executed between Dixon Technologies (India) Limited and
   0.12 LT         2026-11-09 Business update  Secured a significant order from Noida Metro Rail Corporation Ltd for Aqua Line Extension 
          . Filed at 10:37. In the next 30 minutes the volume-weighted price moved +0.19% against the session so far on 1.4x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
   0.12 TCS        2026-11-17 Business update  Press Release-HFS Research ranks TCS as a leader in agentic application management service
          . Filed at 11:00. In the next 30 minutes the volume-weighted price moved +0.54% against the session so far on 0.6x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
   0.12 MARUTI     2026-11-22 Business update  Price increase
   0.12 LT         2026-11-23 Business update  Larsen & Toubro Secures (Large*) Order for Deploying AI Cluster
-         . Filed at 09:34. In the next 30 minutes the volume-weighted price moved -0.26% against the session so far on 1.6x the usual volume for that time of day: nothing unusual for that time of day (n=770). Shown as evidence; not in the score.
+         . Filed at 09:34. In the next 30 minutes the volume-weighted price moved -0.26% against the session so far on 1.6x the usual volume for that time of day: nothing unusual for that time of day (n=772). Shown as evidence; not in the score.
   0.12 LT         2026-11-25 Business update  L&T Wins (Significant*) Order for Battery Energy Storage System in Gujarat
-         . Filed at 11:21. In the next 30 minutes the volume-weighted price moved +0.74% against the session so far on 0.8x the usual volume for that time of day: a half hour like that comes about 1 in 22 at that time of day (n=1,475). Shown as evidence; not in the score.
+         . Filed at 11:21. In the next 30 minutes the volume-weighted price moved +0.74% against the session so far on 0.8x the usual volume for that time of day: a half hour like that comes about 1 in 21 at that time of day (n=1,475). Shown as evidence; not in the score.
   0.12 LT         2026-12-01 Business update  L&T Wins Orders (Mega*) from GRSE for Construction of Two Next Generation Corvettes
          . Filed at 10:41. In the next 30 minutes the volume-weighted price moved -0.29% against the session so far on 0.7x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
   0.12 MARUTI     2026-12-01 Business update  Maruti Suzuki Production Volume: November 2026
@@ -75,22 +70,28 @@ risk: 20x20 covariance over 250 sessions, 1 eigenvalue(s) above the Marchenko-Pa
   0.12 TCS        2026-12-04 Business update  Press Release - TCS SAP Future-Ready Skies Study: 51% of aerospace and defense companies s
          . Filed at 11:35. In the next 30 minutes the volume-weighted price moved +0.21% against the session so far on 1.0x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
   0.12 LT         2026-12-08 Business update  L&T Wins Orders (Significant*) for Residential, Commercial Buildings & Factories Business
-         . Filed at 09:41. In the next 30 minutes the volume-weighted price moved +0.21% against the session so far on 1.8x the usual volume for that time of day: a half hour like that comes about 1 in 6 at that time of day (n=888). Shown as evidence; not in the score.
+         . Filed at 09:41. In the next 30 minutes the volume-weighted price moved +0.21% against the session so far on 1.8x the usual volume for that time of day: a half hour like that comes about 1 in 6 at that time of day (n=890). Shown as evidence; not in the score.
   0.12 TCS        2026-12-08 Business update  Press Release - TCS selected as the first systems integrator to bring Mistral s Crash Dyna
          . Filed at 11:29. In the next 30 minutes the volume-weighted price moved +1.00% against the session so far on 1.1x the usual volume for that time of day: a half hour like that comes about 1 in 17 at that time of day (n=1,475). Shown as evidence; not in the score.
   0.12 TCS        2026-12-09 Business update  Press release - TCS to reimagine Bureau of Indian Standards Manakonline as an AI-powered d
          . Filed at 11:30. In the next 30 minutes the volume-weighted price moved +0.24% against the session so far on 1.1x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
   0.12 TCS        2026-12-10 Business update  Press release - TCS selected by Agfa to support the AI-led transformation of its global IT
          . Filed at 12:00. In the next 30 minutes the volume-weighted price moved +0.71% against the session so far on 1.2x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
+  0.12 RELIANCE   2026-12-11 Business update  Media Release
+         . Filed at 12:09. In the next 30 minutes the volume-weighted price moved -0.14% against the session so far on 1.3x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
   0.12 BAJFINANCE 2026-12-02 Other            Final approval received for establishment of Euro Medium Terms Note Programme (the "MTN Pr
   0.12 ETERNAL    2026-12-02 Other            General Update
   0.12 DEEPAKNTR  2026-12-04 Other            Lnvestment in Deepak Chem Tech Limited by Deepak Phenolics Limited and Deepak Nitrite Limi
+  0.12 RELIANCE   2026-12-11 Other            Update to disclosure dated March 4, 2025 on the KG D6 Gas Migration Claims against Relianc
+         . Filed at 11:57. In the next 30 minutes the volume-weighted price moved -0.28% against the session so far on 1.3x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
+  0.12 MARUTI     2026-12-11 Other            General Updates
+  0.12 SUNPHARMA  2026-12-11 Other            Update about Subsidiary Company
   0.12 ASIANPAINT 2026-11-20 Insider trade    Trading Plan pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015
          . Filed at 11:20. In the next 30 minutes the volume-weighted price moved -0.10% against the session so far on 0.5x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
-  0.10 ASIANPAINT 2026-11-06 Management       Leo Puri joins as Independent Director
-         . Leo Puri, Independent Director: board oversight role
   0.10 CREDITACC  2026-11-25 Management       Udaya Kumar Hebbar resigns as Non-Executive Director
          . Udaya Kumar Hebbar, Non-Executive Director: board oversight role
+  0.10 SRF        2026-12-11 Management       Puneet Yadu Dalmia resigns as Non-Executive Independent Director
+         . Puneet Yadu Dalmia, Non-Executive Independent Director: board oversight role
   0.09 BAJFINANCE 2026-11-11 Fund raise       Company opened its qualified institutions placement of equity shares and approved a floor 
   0.09 KAYNES     2026-11-12 M&A              Executed a binding term sheet with Vishay Intertechnology and Ecomal Nederland to establis
   0.09 ETERNAL    2026-12-04 M&A              Acquisition of shares of Vivish Technologies Private Limited and sale of shares of Adonmo 
@@ -99,6 +100,7 @@ risk: 20x20 covariance over 250 sessions, 1 eigenvalue(s) above the Marchenko-Pa
   0.09 LT         2026-12-08 M&A              Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Gre
          . Filed at 13:29. In the next 30 minutes the volume-weighted price moved -0.09% against the session so far on 1.5x the usual volume for that time of day: nothing unusual for that time of day (n=1,475). Shown as evidence; not in the score.
   0.09 LT         2026-12-09 M&A              Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Developmen
+  0.09 SUNPHARMA  2026-12-11 M&A              Completion of Acquisition of Organon & Co
   0.09 BAJFINANCE 2026-11-17 Fund raise       Allotment of 114146341 securities pursuant to Qualified Institution Placement at its meeti
   0.09 PAYTM      2026-12-02 Fund raise       Allotment of 1,91,338 equity shares pursuant to exercise of stock options under One 97 Emp
   0.09 BAJFINANCE 2026-12-03 Fund raise       Allotment of 115600 Non Convertible Securities at its meeting held on December 03, 2026
@@ -110,18 +112,18 @@ risk: 20x20 covariance over 250 sessions, 1 eigenvalue(s) above the Marchenko-Pa
   0.09 HDFCBANK   2026-12-07 Management       Change in Management
   0.08 CGPOWER    2026-11-07 Legal & regulatory High Court stays MPCB closure direction for Waluj manufacturing unit
   0.08 PAYTM      2026-11-13 Legal & regulatory RBI grants in-principle authorization to Paytm Payments Services Limited to operate PPIs
-         . Filed at 14:42. In the next 30 minutes the volume-weighted price moved +0.88% against the session so far on 4.6x the usual volume for that time of day: a half hour like that comes about 1 in 39 at that time of day (n=965). Shown as evidence; not in the score.
+         . Filed at 14:42. In the next 30 minutes the volume-weighted price moved +0.88% against the session so far on 4.6x the usual volume for that time of day: a half hour like that comes about 1 in 37 at that time of day (n=967). Shown as evidence; not in the score.
   0.08 SRF        2026-11-20 Legal & regulatory Dear Sir
   0.08 RELIANCE   2026-12-01 Legal & regulatory Action(s) taken or orders passed
   0.08 BHARTIARTL 2026-12-09 Legal & regulatory (‘SEBI Listing Regulations’)
-         . Filed at 14:50. In the next 30 minutes the volume-weighted price moved +0.39% against the session so far on 2.8x the usual volume for that time of day: a half hour like that comes about 1 in 22 at that time of day (n=848). Shown as evidence; not in the score.
+  0.08 SRF        2026-12-11 Legal & regulatory Dear Sir
   0.04 TRENT      2026-11-16 Credit rating    Intimation regarding Credit Rating
   0.04 TITAN      2026-11-23 Credit rating    Ratings Update from ICRA Ltd
   0.04 SUNPHARMA  2026-11-23 Credit rating    Credit Rating
   0.04 KAYNES     2026-12-05 Credit rating    Credit Rating- Affirmation and Withdrawal
---- THE CLOSE 2026-12-10: portfolio -0.80%, NIFTY -0.94%, alpha +0.10% (1 in 1); 5 up, 15 down; regime calm; rotation -0.05
-    sectors vs NIFTY: Auto +0.87%, Pharma +0.51%, FMCG +0.48%, Energy +0.37%, Realty +0.30%, Bank +0.28%, Infra -0.40%, Metal -0.69%, IT -0.91%
-    world: Nikkei 225 +0.77% (12-10), Hang Seng -0.08% (12-10), Shanghai +0.49% (12-10), KOSPI +1.71% (12-10), NIFTY 50 -0.94% (12-10), DAX -1.43% (12-10), Euro Stoxx 50 -1.44% (12-10), FTSE 100 -0.92% (12-10), S&P 500 +0.01% (12-09), Nasdaq +0.16% (12-09)
---- SET ASIDE (103 events, 116 filings)
+--- THE CLOSE 2026-12-11: portfolio +0.36%, NIFTY +0.79%, alpha -0.34% (1 in 2); 13 up, 7 down; regime normal; rotation -0.13
+    sectors vs NIFTY: Auto +0.85%, Realty +0.34%, Bank +0.28%, Infra -0.11%, FMCG -0.55%, Energy -0.87%, Pharma -0.89%, IT -1.65%, Metal -1.65%
+    world: Nikkei 225 -3.76% (12-11), Hang Seng -0.88% (12-11), Shanghai -0.65% (12-11), KOSPI -5.36% (12-11), NIFTY 50 +0.79% (12-11), DAX -1.13% (12-11), Euro Stoxx 50 -0.74% (12-11), FTSE 100 -0.79% (12-11), S&P 500 -2.91% (12-10), Nasdaq -3.03% (12-10)
+--- SET ASIDE (100 events, 113 filings)
 
-run: {'filings': 196, 'events': 157, 'documents_read': 9, 'tiers': {'act': {'events': 6, 'filings': 10}, 'glance': {'events': 48, 'filings': 70}, 'aside': {'events': 103, 'filings': 116}}, 'llm': {'calls': 0, 'cache_hits': 9, 'input_tokens': 0, 'output_tokens': 0, 'by_tier': {}}, 'http': {'fetched': 451, 'cached': 2064, 'bytes': 27375702}, 'seconds': 595.5, 'ocr_pages': 2, 'llm_available': False}
+run: {'filings': 197, 'events': 158, 'documents_read': 6, 'tiers': {'act': {'events': 4, 'filings': 8}, 'glance': {'events': 54, 'filings': 76}, 'aside': {'events': 100, 'filings': 113}}, 'llm': {'calls': 0, 'cache_hits': 6, 'input_tokens': 0, 'output_tokens': 0, 'by_tier': {}}, 'http': {'fetched': 460, 'cached': 2055, 'bytes': 33225107}, 'seconds': 618.3, 'ocr_pages': 2, 'llm_available': False}
