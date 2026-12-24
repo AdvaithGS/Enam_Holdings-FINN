@@ -1,11 +1,11 @@
-FINN digest  2026-12-24 16:39 IST  window 2026-11-19 .. 2026-12-24
+FINN digest  2026-12-24 23:45 IST  window 2026-11-19 .. 2026-12-24
 baseline P(noticed | no filing) = 0.071; 'what matters' cut-off = 3x = 0.214
-market volume: 600 sessions from constituent medians (bhavcopy), 1234 with aggregate NIFTY 500 turnover as fallback
+market volume: 600 sessions from constituent medians (bhavcopy), 1235 with aggregate NIFTY 500 turnover as fallback
 prices: 20 stocks, latest session 2026-12-24; fx {'USD': 92.92, 'EUR': 99.2864, 'GBP': 118.6623}
 quiet period (quarter ended 2026-09-30): no holding is in one
-filings: 206 in window
+filings: 209 in window
 opaque titles opened locally: 49 (OCR pages: 1)
-events after folding: 172
+events after folding: 175
 intraday: 24 filings timed during trading hours
 merged 3 events that were the same disclosure under two categories
   sector model RELIANCE: no peer factor passes
@@ -28,7 +28,7 @@ merged 3 events that were the same disclosure under two categories
   sector model DEEPAKNTR (R2 8%, 1 of 1 tested): its Specialty Chemicals peers [PIDILITIND, FLUOROCHEM, NAVINFLUOR, AETHER...] t = 4.4, PC1 31%
   sector model CREDITACC (R2 16%, 1 of 1 tested): its Microfinance Institutions peers [SATIN, MUTHOOTMF, FUSION, SPANDANA] t = 6.6, PC1 42%
   sector model PAYTM (R2 8%, 1 of 1 tested): its Nifty Financial Services Ex-Bank peers [BSE, BAJFINANCE, LICHSGFIN, MUTHOOTFIN...] t = 4.4, PC1 24%
-moves without a filing: 110 examined, 47 with a supported explanation
+moves without a filing: 110 examined, 48 with a supported explanation
 risk: 20x20 covariance over 250 sessions, 1 eigenvalue(s) above the Marchenko-Pastur edge kept, the rest flattened
 
 --- WHAT MATTERS (4)
@@ -43,7 +43,7 @@ risk: 20x20 covariance over 250 sessions, 1 eigenvalue(s) above the Marchenko-Pa
   0.21 BAJFINANCE 2026-12-21 Management       Rajeev Kumar joins as President - Credit Risk and Underwriting (Commercial Business)
          . Rajeev Kumar, President - Credit Risk and Underwriting (Commercial Business): senior executive
          . Filed at 15:04. In the next 30 minutes the volume-weighted price moved +0.11% against the session so far on 0.7x the usual volume for that time of day: nothing unusual for that time of day (n=753). Shown as evidence; not in the score.
---- WORTH A GLANCE (72)
+--- WORTH A GLANCE (73)
   0.21 SUNPHARMA  2026-12-11 Other            Update about Subsidiary Company
          . The stock moved +3.3% vs market on 2.6x volume that session; for its volatility at the time, a day this unusual comes about 1 in 56. This event carries 57% of the credit among 2 that session.
   0.21 SRF        2026-12-22 Business update  Rumour Verification - Regulation 30(11)
@@ -129,17 +129,16 @@ risk: 20x20 covariance over 250 sessions, 1 eigenvalue(s) above the Marchenko-Pa
          . Filed at 14:39. In the next 30 minutes the volume-weighted price moved -0.07% against the session so far on 1.3x the usual volume for that time of day: nothing unusual for that time of day (n=1,043). Shown as evidence; not in the score.
   0.09 LT         2026-12-22 M&A              (SEBI LODR) – Acquisition of further stake in L&T-MHI Power Boilers Private Limited and L&
   0.09 PAYTM      2026-12-22 M&A              Approval for incorporation of a wholly owned subsidiary for expansion of financial service
+  0.09 KAYNES     2026-12-24 M&A              Kaynes Technology India Limited has announced the readiness for production of its new Prin
   0.09 PAYTM      2026-12-02 Fund raise       Allotment of 1,91,338 equity shares pursuant to exercise of stock options under One 97 Emp
   0.09 CGPOWER    2026-11-30 Management       (“Listing Regulations”) – Changes in Senior Management Personnel of the Company
   0.09 HDFCBANK   2026-11-30 Management       Change in Management
   0.09 SUNPHARMA  2026-12-01 Management       Resignation of Senior Management Personnel
   0.09 HDFCBANK   2026-12-07 Management       Change in Management
   0.09 HDFCBANK   2026-12-14 Management       Change in Management
-  0.09 LT         2026-12-17 Management       Intimation regarding the sad demise of Shri A. M. Naik, Chairman Emeritus
-         . Filed at 14:09. In the next 30 minutes the volume-weighted price moved +0.38% against the session so far on 0.3x the usual volume for that time of day: nothing unusual for that time of day (n=1,397). Shown as evidence; not in the score.
 --- THE CLOSE 2026-12-24: portfolio -1.38%, NIFTY -0.96%, alpha -0.47% (1 in 3); 2 up, 18 down; regime calm; rotation 0.0
     sectors vs NIFTY: Bank +0.95%, Metal +0.77%, Energy +0.55%, Pharma +0.42%, Infra -0.15%, Auto -0.67%, Realty -0.99%, FMCG -1.14%, IT -1.43%
-    world: Nikkei 225 +0.70% (12-24), Hang Seng +0.46% (12-24), Shanghai +0.14% (12-24), KOSPI +0.44% (12-24), NIFTY 50 -0.96% (12-24), DAX +1.41% (12-23), Euro Stoxx 50 +0.00% (12-24), FTSE 100 +0.97% (12-23), S&P 500 +0.82% (12-23), Nasdaq +1.14% (12-23)
---- SET ASIDE (93 events, 110 filings)
+    world: Nikkei 225 +0.70% (12-24), Hang Seng +0.46% (12-24), Shanghai +0.14% (12-24), KOSPI +0.44% (12-24), NIFTY 50 -0.96% (12-24), DAX +1.41% (12-23), Euro Stoxx 50 +0.25% (12-24), FTSE 100 +0.28% (12-24), S&P 500 +0.71% (12-24), Nasdaq +0.63% (12-24)
+--- SET ASIDE (95 events, 112 filings)
 
-run: {'filings': 206, 'events': 169, 'documents_read': 0, 'tiers': {'act': {'events': 4, 'filings': 6}, 'glance': {'events': 72, 'filings': 90}, 'aside': {'events': 93, 'filings': 110}}, 'llm': {'calls': 0, 'cache_hits': 0, 'input_tokens': 0, 'output_tokens': 0, 'by_tier': {}}, 'http': {'fetched': 451, 'cached': 2077, 'bytes': 25788533}, 'seconds': 602.2, 'ocr_pages': 1, 'llm_available': False}
+run: {'filings': 209, 'events': 172, 'documents_read': 0, 'tiers': {'act': {'events': 4, 'filings': 6}, 'glance': {'events': 73, 'filings': 91}, 'aside': {'events': 95, 'filings': 112}}, 'llm': {'calls': 0, 'cache_hits': 0, 'input_tokens': 0, 'output_tokens': 0, 'by_tier': {}}, 'http': {'fetched': 307, 'cached': 2223, 'bytes': 17950243}, 'seconds': 439.5, 'ocr_pages': 1, 'llm_available': False}
